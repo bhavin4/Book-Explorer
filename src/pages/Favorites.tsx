@@ -1,5 +1,5 @@
 import React from "react";
-import { useAppDispatch, useAppSelector } from "../hooks/typedHooks";
+import { useAppDispatch, useAppSelector } from "../hooks/typeHooks";
 import { removeFavorite } from "../features/favorites/favoritesSlice";
 import BookCard from "../components/BookCard";
 import Button from "../components/ui/Button";

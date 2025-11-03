@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { fetchBookById, Volume } from "../utils/api";
-import { useAppDispatch, useAppSelector } from "../hooks/typedHooks";
+import { useAppDispatch, useAppSelector } from "../hooks/typeHooks";
 import { addFavorite, removeFavorite } from "../features/favorites/favoritesSlice";
 import { ArrowLeft, Launch } from "@mui/icons-material";
 import FavoriteButton from "../components/ui/FavoriteButton";

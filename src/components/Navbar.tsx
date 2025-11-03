@@ -1,7 +1,7 @@
 import { NavLink } from "react-router-dom";
 import MenuBookIcon from "@mui/icons-material/MenuBook";
 import FavoriteIcon from "@mui/icons-material/Favorite";
-import { useAppSelector } from "../hooks/typedHooks";
+import { useAppSelector } from "../hooks/typeHooks";
 
 export default function Navbar(): JSX.Element {
   const favoritesCount = useAppSelector((s) => s.favorites.items.length);

@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { Volume } from "../utils/api";
 import FavoriteButton from "./ui/FavoriteButton";
-import { useAppSelector } from "../hooks/typedHooks";
+import { useAppSelector } from "../hooks/typeHooks";
 
 type Props = {
   item: Volume;
@@ -11,8 +11,6 @@ type Props = {
 export default function BookCard({ item, onToggleFav }: Props) {
   const info = item.volumeInfo;
   const thumb = info.imageLinks?.thumbnail;
-
-  // ✅ get favorites from Redux
   const favorites = useAppSelector((s) => s.favorites.items);
   const isFav = favorites.some((fav) => fav.id === item.id);
 

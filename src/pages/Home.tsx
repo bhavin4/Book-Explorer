@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import BookCard from "../components/BookCard";
 import Snackbar from "@mui/material/Snackbar";
 import MuiAlert, { AlertColor } from "@mui/material/Alert";
-import { useAppDispatch, useAppSelector } from "../hooks/typedHooks";
+import { useAppDispatch, useAppSelector } from "../hooks/typeHooks";
 import { addFavorite, removeFavorite } from "../features/favorites/favoritesSlice";
 import { fetchBooks, Volume } from "../utils/api";
 import SearchBar from "../components/SearchBar";
